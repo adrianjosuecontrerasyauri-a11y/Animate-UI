@@ -1,1 +1,358 @@
+/* ==========================================================================
+   MI-FRAMEWORK.CSS - Sistema UI Declarativo en Español
+   ========================================================================== */
 
+:root {
+  /* Paleta de colores personalizable */
+  --color-primario: #2563eb;
+  --color-primario-oscuro: #1d4ed8;
+  --color-secundario: #64748b;
+  --color-exito: #16a34a;
+  --color-peligro: #dc2626;
+  --color-advertencia: #d97706;
+  
+  /* Neutros y Fondos */
+  --fondo-pagina: #f8fafc;
+  --fondo-tarjeta: #ffffff;
+  --texto-principal: #0f172a;
+  --texto-suave: #475569;
+  --borde-color: #e2e8f0;
+
+  /* Espaciado y Bordes */
+  --radio: 8px;
+  --sombra: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+  --sombra-fuerte: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+  --transicion: all 0.25s ease;
+}
+
+/* --- Reinicio y Tipografía Base --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--fondo-pagina);
+  color: var(--texto-principal);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* --- Sistema de Contenedores y Rejilla Responsive --- */
+.contenedor {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.seccion {
+  padding: 3.5rem 0;
+}
+
+.fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.columna {
+  flex: 1 1 280px; /* Se adapta automáticamente sin media queries complejas */
+}
+
+.centrado {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- Tipografía y Utilidades --- */
+h1, h2, h3, h4 {
+  font-weight: bold;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+}
+
+h1 { font-size: clamp(2rem, 4vw, 3rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
+h3 { font-size: 1.25rem; }
+p { margin-bottom: 1rem; color: var(--texto-suave); }
+
+.texto-destacado { color: var(--color-primario); }
+.margen-arriba { margin-top: 1.5rem; }
+.margen-abajo { margin-bottom: 1.5rem; }
+
+/* --- Navegación --- */
+.barra-navegacion {
+  background-color: var(--fondo-tarjeta);
+  border-bottom: 1px solid var(--borde-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 1rem 0;
+}
+
+.barra-navegacion .contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.marca {
+  font-size: 1.35rem;
+  font-weight: bold;
+  color: var(--texto-principal);
+  text-decoration: none;
+}
+
+.menu-enlaces {
+  display: flex;
+  gap: 1.25rem;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+/* --- Enlaces --- */
+.enlace {
+  color: var(--color-primario);
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+  transition: var(--transicion);
+}
+
+.enlace::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--color-primario);
+  transition: width 0.3s ease;
+}
+
+.enlace:hover::after {
+  width: 100%;
+}
+
+/* --- Botones --- */
+.boton {
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: var(--radio);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: var(--transicion);
+  user-select: none;
+}
+
+.boton:active { transform: scale(0.97); }
+
+.boton-primario {
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+.boton-primario:hover { background-color: var(--color-primario-oscuro); }
+
+.boton-secundario {
+  background-color: var(--color-secundario);
+  color: #ffffff;
+}
+.boton-secundario:hover { filter: brightness(0.9); }
+
+.boton-contorno {
+  background-color: transparent;
+  border-color: var(--color-primario);
+  color: var(--color-primario);
+}
+.boton-contorno:hover {
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+
+.boton-peligro {
+  background-color: var(--color-peligro);
+  color: #ffffff;
+}
+
+/* --- Tarjetas y Alertas --- */
+.tarjeta {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde-color);
+  border-radius: var(--radio);
+  padding: 1.5rem;
+  box-shadow: var(--sombra);
+  transition: var(--transicion);
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra-fuerte);
+}
+
+.alerta {
+  padding: 1rem 1.25rem;
+  border-radius: var(--radio);
+  border-left: 5px solid var(--color-primario);
+  background-color: #eff6ff;
+  color: var(--texto-principal);
+  margin-bottom: 1rem;
+}
+
+.alerta-exito { border-left-color: var(--color-exito); background-color: #f0fdf4; }
+.alerta-advertencia { border-left-color: var(--color-advertencia); background-color: #fffbeb; }
+
+/* --- Tablas Responsive (Para Documentación) --- */
+.tabla-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radio);
+  border: 1px solid var(--borde-color);
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--fondo-tarjeta);
+  text-align: left;
+}
+
+.tabla th, .tabla td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--borde-color);
+}
+
+.tabla th {
+  background-color: #f1f5f9;
+  font-weight: bold;
+}
+
+.codigo-inline {
+  background-color: #e2e8f0;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.9em;
+  color: #be123c;
+}
+
+/* --- Ventanas Modales --- */
+.ventana-fondo {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transicion);
+}
+
+.ventana-fondo.activa {
+  opacity: 1;
+  visibility: visible;
+}
+
+.ventana-caja {
+  background-color: var(--fondo-tarjeta);
+  border-radius: var(--radio);
+  width: 100%;
+  max-width: 500px;
+  padding: 1.75rem;
+  box-shadow: var(--sombra-fuerte);
+  transform: translateY(-20px);
+  transition: var(--transicion);
+  position: relative;
+}
+
+.ventana-fondo.activa .ventana-caja {
+  transform: translateY(0);
+}
+
+.ventana-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--borde-color);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.boton-cerrar {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: var(--texto-suave);
+}
+
+.boton-cerrar:hover { color: var(--color-peligro); }
+
+/* ==========================================================================
+   ANIMACIONES DE TEXTO E INTERFAZ
+   ========================================================================== */
+
+/* 1. Texto Flotante (Levita suavemente) */
+.texto-flotante {
+  display: inline-block;
+  animation: flotar 3s ease-in-out infinite;
+}
+
+@keyframes flotar {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+/* 2. Efecto para el Cambio de Texto Dinámico (JS) */
+.texto-cambiante {
+  display: inline-block;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.texto-cambiante.oculto {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+/* 3. Cursor parpadeante para Máquina de Escribir */
+.texto-maquina::after {
+  content: "|";
+  animation: parpadeo 0.8s infinite;
+  margin-left: 2px;
+  color: var(--color-primario);
+}
+
+@keyframes parpadeo {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* 4. Aparición suave al cargar */
+.aparecer {
+  animation: aparecerSuave 0.7s ease forwards;
+}
+
+@keyframes aparecerSuave {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
