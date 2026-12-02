@@ -1,1 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiFramework CSS/JS - Documentación Oficial</title>
+  <!-- Enlace a tu hoja de estilos -->
+  <link rel="stylesheet" href="mi-framework.css">
+</head>
+<body>
 
+  <!-- BARRA DE NAVEGACIÓN -->
+  <header class="barra-navegacion">
+    <div class="contenedor">
+      <a href="#" class="marca">MiFramework <span class="texto-destacado">UI</span></a>
+      <nav>
+        <ul class="menu-enlaces">
+          <li><a href="#animaciones" class="enlace">Animaciones</a></li>
+          <li><a href="#componentes" class="enlace">Componentes</a></li>
+          <li><a href="#ventanas" class="enlace">Ventanas</a></li>
+          <li><a href="#guia" class="enlace">Guía de Clases</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PORTADA PRINCIPAL -->
+  <section class="seccion centrado aparecer">
+    <div class="contenedor">
+      <span class="texto-flotante alerta">✨ Versión 1.0 • Tipografía Arial • 100% Responsive</span>
+      
+      <h1 class="margen-arriba">
+        Crea sitios web <br>
+        <span class="texto-destacado texto-cambiante" 
+              data-palabras="modernos y rápidos, sin complicaciones, editando solo HTML, totalmente adaptables" 
+              data-velocidad="2200">
+          modernos y rápidos
+        </span>
+      </h1>
+
+      <p style="max-width: 650px;">
+        Un micro-framework ligero diseñado en español. No necesitas tocar CSS ni JavaScript para construir interfaces interactivas, ventanas modales y textos animados.
+      </p>
+
+      <div class="margen-arriba">
+        <a href="#guia" class="boton boton-primario">Ver Guía de Uso</a>
+        <button class="boton boton-contorno" data-abrir-ventana="ventana-ejemplo">Probar Ventana Modal</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 1: ANIMACIONES DE TEXTO -->
+  <section id="animaciones" class="seccion">
+    <div class="contenedor">
+      <h2>1. Animaciones de Texto</h2>
+      <p>Controla todas las animaciones directamente desde tus etiquetas HTML usando clases y atributos <span class="codigo-inline">data-*</span>.</p>
+
+      <div class="fila margen-arriba">
+        <!-- Tarjeta Cambio de Texto -->
+        <div class="columna tarjeta">
+          <h3>Cambio de Texto</h3>
+          <p>Rota automáticamente entre una lista de palabras separadas por comas:</p>
+          <div class="alerta">
+            Este sistema es: 
+            <strong class="texto-destacado texto-cambiante" data-palabras="Ligero, Intuitivo, Elegante, Reutilizable">Ligero</strong>
+          </div>
+          <small>Atributo: <span class="codigo-inline">data-palabras="A, B, C"</span></small>
+        </div>
+
+        <!-- Tarjeta Texto Flotante -->
+        <div class="columna tarjeta">
+          <h3>Texto Flotante</h3>
+          <p>Ideal para destacar insignias, títulos o llamadas a la acción:</p>
+          <div class="alerta alerta-exito">
+            <span class="texto-flotante">🚀 <strong>¡Estoy flotando suavemente!</strong></span>
+          </div>
+          <small>Clase: <span class="codigo-inline">.texto-flotante</span></small>
+        </div>
+
+        <!-- Tarjeta Máquina de Escribir -->
+        <div class="columna tarjeta">
+          <h3>Máquina de Escribir</h3>
+          <p>Escribe y borra frases automáticamente letra por letra:</p>
+          <div class="alerta alerta-advertencia">
+            Aprende: <strong class="texto-maquina" data-palabras="HTML5 Semántico, CSS3 Responsive, JavaScript Puro"></strong>
+          </div>
+          <small>Clase: <span class="codigo-inline">.texto-maquina</span></small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2: BOTONES, ENLACES Y TARJETAS -->
+  <section id="componentes" class="seccion">
+    <div class="contenedor">
+      <h2>2. Botones, Enlaces y Alertas</h2>
+      <p>Elementos listos para usar combinando la clase base con su modificador de color.</p>
+
+      <div class="tarjeta margen-arriba">
+        <h3>Botones</h3>
+        <div class="fila" style="align-items: center;">
+          <button class="boton boton-primario">Botón Primario</button>
+          <button class="boton boton-secundario">Botón Secundario</button>
+          <button class="boton boton-contorno">Botón Contorno</button>
+          <button class="boton boton-peligro">Botón Peligro</button>
+          <a href="#guia" class="enlace">Enlace Animado →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: VENTANAS MODALES -->
+  <section id="ventanas" class="seccion">
+    <div class="contenedor">
+      <h2>3. Ventanas Modales (Pop-ups)</h2>
+      <p>Crea tantas ventanas como quieras asignándoles un <span class="codigo-inline">id</span> único y vinculando cualquier botón con <span class="codigo-inline">data-abrir-ventana</span>.</p>
+      
+      <button class="boton boton-primario" data-abrir-ventana="ventana-ejemplo">Abrir Ventana 1</button>
+      <button class="boton boton-secundario" data-abrir-ventana="ventana-info">Abrir Ventana de Información</button>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 4: TABLA DE REFERENCIA DEL FRAMEWORK -->
+  <section id="guia" class="seccion">
+    <div class="contenedor">
+      <h2>4. Diccionario Rápido del Framework</h2>
+      <p>Consulta esta tabla cada vez que crees una nueva página HTML.</p>
+
+      <div class="tabla-responsive margen-arriba">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Elemento</th>
+              <th>Clase o Atributo HTML</th>
+              <th>Función</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Estructura</td>
+              <td><span class="codigo-inline">.contenedor</span> / <span class="codigo-inline">.fila</span> / <span class="codigo-inline">.columna</span></td>
+              <td>Centra el contenido y crea columnas automáticas adaptables a celulares.</td>
+            </tr>
+            <tr>
+              <td>Botones</td>
+              <td><span class="codigo-inline">.boton .boton-primario</span></td>
+              <td>Estiliza botones o enlaces. Variantes: <span class="codigo-inline">-secundario</span>, <span class="codigo-inline">-contorno</span>, <span class="codigo-inline">-peligro</span>.</td>
+            </tr>
+            <tr>
+              <td>Enlaces</td>
+              <td><span class="codigo-inline">.enlace</span></td>
+              <td>Enlace con subrayado animado al pasar el cursor.</td>
+            </tr>
+            <tr>
+              <td>Texto Flotante</td>
+              <td><span class="codigo-inline">.texto-flotante</span></td>
+              <td>Aplica levitación infinita suave al texto o etiqueta.</td>
+            </tr>
+            <tr>
+              <td>Cambio de Texto</td>
+              <td><span class="codigo-inline">.texto-cambiante</span> + <span class="codigo-inline">data-palabras="A, B"</span></td>
+              <td>Intercambia palabras con efecto de desvanecimiento. Opcional: <span class="codigo-inline">data-velocidad="2000"</span>.</td>
+            </tr>
+            <tr>
+              <td>Máquina de Escribir</td>
+              <td><span class="codigo-inline">.texto-maquina</span> + <span class="codigo-inline">data-palabras="A, B"</span></td>
+              <td>Simula escritura y borrado en tiempo real.</td>
+            </tr>
+            <tr>
+              <td>Abrir Ventana</td>
+              <td><span class="codigo-inline">data-abrir-ventana="mi-id"</span></td>
+              <td>Abre la ventana modal cuyo <span class="codigo-inline">id</span> coincida con el valor indicado.</td>
+            </tr>
+            <tr>
+              <td>Cerrar Ventana</td>
+              <td><span class="codigo-inline">data-cerrar-ventana</span></td>
+              <td>Cierra la ventana actual (también se cierra haciendo clic fuera o con ESC).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEFINICIÓN DE VENTANAS MODALES (Ocultas hasta que se activan) -->
+  
+  <!-- Ventana 1 -->
+  <div id="ventana-ejemplo" class="ventana-fondo">
+    <div class="ventana-caja">
+      <div class="ventana-cabecera">
+        <h3>Ventana Interactiva</h3>
+        <button class="boton-cerrar" data-cerrar-ventana>&times;</button>
+      </div>
+      <p>Esta ventana funciona sin que hayas escrito una sola línea de JavaScript adicional. Puedes poner formularios, textos o imágenes aquí dentro.</p>
+      <div class="margen-arriba" style="text-align: right;">
+        <button class="boton boton-secundario" data-cerrar-ventana>Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ventana 2 -->
+  <div id="ventana-info" class="ventana-fondo">
+    <div class="ventana-caja">
+      <div class="ventana-cabecera">
+        <h3>Información del Sistema</h3>
+        <button class="boton-cerrar" data-cerrar-ventana>&times;</button>
+      </div>
+      <div class="alerta alerta-exito">
+        Fuente predeterminada activa: <strong>Arial</strong>.
+      </div>
+      <p>Para crear más ventanas, simplemente copia y pega este bloque <span class="codigo-inline">&lt;div class="ventana-fondo"&gt;</span> en tu HTML y cámbiale el atributo <span class="codigo-inline">id</span>.</p>
+      <div class="margen-arriba" style="text-align: right;">
+        <button class="boton boton-primario" data-cerrar-ventana>Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Enlace al motor JavaScript -->
+  <script src="mi-framework.js"></script>
+</body>
+</html>
