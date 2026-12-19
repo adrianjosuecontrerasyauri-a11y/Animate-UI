@@ -3,368 +3,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MiFramework UI - Documentación con Ejemplos</title>
-  <link rel="stylesheet" href="mi-framework.css">
+  <title>Animate UI - Inicio</title>
+  <link rel="stylesheet" href="animate-ui.css">
 </head>
 <body>
 
-  <!-- BARRA DE NAVEGACIÓN -->
   <header class="barra-navegacion">
     <div class="contenedor">
-      <a href="#" class="marca">MiFramework <span class="texto-destacado">UI</span></a>
+      <a href="index.html" class="marca">Animate <span class="texto-destacado">UI</span></a>
+      <button class="boton-menu-movil" type="button" aria-label="Abrir menú" aria-expanded="false" data-icono-cerrado="☰" data-icono-abierto="✕">☰</button>
       <nav>
         <ul class="menu-enlaces">
-          <li><a href="#inicio-rapido" class="enlace">Inicio Rápido</a></li>
-          <li><a href="#estructura" class="enlace">Estructura</a></li>
-          <li><a href="#animaciones" class="enlace">Animaciones</a></li>
-          <li><a href="#componentes" class="enlace">Botones y Alertas</a></li>
-          <li><a href="#ventanas" class="enlace">Ventanas</a></li>
+          <li><a href="index.html" class="enlace">Inicio</a></li>
+          <li><a href="paginas/animaciones-texto.html" class="enlace">Texto Animado</a></li>
+          <li><a href="paginas/animaciones-svg.html" class="enlace">SVG Animado</a></li>
+          <li><a href="paginas/componentes-basicos.html" class="enlace">Componentes Básicos</a></li>
+          <li><a href="paginas/componentes-medios.html" class="enlace">Medios y Modales</a></li>
+          <li><a href="paginas/tarjetas-galeria.html" class="enlace">Tarjetas y Galería</a></li>
+          <li><a href="paginas/contacto.html" class="enlace">Contacto</a></li>
+          <li><a href="paginas/acerca.html" class="enlace">Acerca</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- PORTADA PRINCIPAL -->
-  <section class="seccion centrado aparecer">
-    <div class="contenedor">
-      <span class="texto-flotante alerta">✨ Versión 1.1 • Tipografía Arial • Documentación Interactiva</span>
-      
-      <h1 class="margen-arriba">
-        Construye páginas web <br>
-        <span class="texto-destacado texto-cambiante" 
-              data-palabras="copiando y pegando HTML, sin escribir CSS extra, 100% adaptables a móviles, con animaciones integradas" 
-              data-velocidad="2300">
-          copiando y pegando HTML
-        </span>
-      </h1>
-
-      <p style="max-width: 680px;">
-        Esta guía contiene todos los bloques de código listos para usar. Haz clic en <strong>Copiar HTML</strong> en cualquier ejemplo y pégalo directamente en tu proyecto.
-      </p>
-
-      <div class="margen-arriba">
-        <a href="#inicio-rapido" class="boton boton-primario">Empezar Ahora</a>
-        <button class="boton boton-contorno" data-abrir-ventana="ventana-ejemplo">Probar Ventana Modal</button>
+  <main>
+    <section class="seccion centrado aparecer">
+      <div class="contenedor">
+        <span class="texto-flotante alerta">Animate UI • Fuente Arial • HTML Dividido</span>
+        <h1 class="margen-arriba">Animate <span class="texto-destacado">UI</span></h1>
+        <p style="max-width: 680px;">
+          Framework web ligero en español, sin dependencias externas, con tipografía Arial, atributos declarativos <span class="codigo-inline">data-*</span> y páginas organizadas por categoría con botón Copiar HTML.
+        </p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SECCIÓN 0: PLANTILLA BASE -->
-  <section id="inicio-rapido" class="seccion">
-    <div class="contenedor">
-      <h2>0. Plantilla Base (Paso Obligatorio)</h2>
-      <p>Todo archivo HTML nuevo debe tener esta estructura mínima para conectar el diseño (<span class="codigo-inline">mi-framework.css</span>) y la interactividad (<span class="codigo-inline">mi-framework.js</span>).</p>
+    <section class="seccion">
+      <div class="contenedor">
+        <h2>Secciones Disponibles</h2>
+        <div class="fila margen-arriba">
+          <article class="columna tarjeta">
+            <h3>Animaciones de Texto</h3>
+            <p>Efectos tipográficos como cambio de palabras, máquina de escribir, brillo, onda, pulso y contadores.</p>
+            <a href="paginas/animaciones-texto.html" class="enlace">Ir a Texto Animado →</a>
+          </article>
+          <article class="columna tarjeta">
+            <h3>Animaciones SVG</h3>
+            <p>Gráficos vectoriales con dibujo de trazo, rotación continua, latido y flotación.</p>
+            <a href="paginas/animaciones-svg.html" class="enlace">Ir a SVG Animado →</a>
+          </article>
+          <article class="columna tarjeta">
+            <h3>Componentes Básicos</h3>
+            <p>Botones, enlaces, alertas, pestañas y acordeones listos para reutilizar.</p>
+            <a href="paginas/componentes-basicos.html" class="enlace">Ir a Componentes Básicos →</a>
+          </article>
+          <article class="columna tarjeta">
+            <h3>Medios y Modales</h3>
+            <p>Carrusel, video de escritorio, ventanas modales y formularios con aviso.</p>
+            <a href="paginas/componentes-medios.html" class="enlace">Ir a Medios y Modales →</a>
+          </article>
+        </div>
 
-      <div class="tarjeta">
-        <div class="cabecera-codigo">
-          <span>Estructura base de cualquier página HTML:</span>
-          <button class="boton-copiar" data-copiar='<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi Página</title>
-  <link rel="stylesheet" href="mi-framework.css">
-</head>
-<body>
-
-  <main class="contenedor seccion">
-    <h1>Hola Mundo</h1>
-    <p>Editando solo con HTML.</p>
+        <div class="fila margen-arriba">
+          <article class="columna tarjeta">
+            <h3>Tarjetas y Galería</h3>
+            <p>Disposición en columnas para tarjetas con imagen, descripciones y llamadas a la acción.</p>
+            <a href="paginas/tarjetas-galeria.html" class="enlace">Ir a Tarjetas y Galería →</a>
+          </article>
+          <article class="columna tarjeta">
+            <h3>Contacto</h3>
+            <p>Formulario de consulta, canales de atención y modal informativo de horarios.</p>
+            <a href="paginas/contacto.html" class="enlace">Ir a Contacto →</a>
+          </article>
+          <article class="columna tarjeta">
+            <h3>Acerca</h3>
+            <p>Resumen del sistema, criterios de diseño y preguntas frecuentes en acordeón.</p>
+            <a href="paginas/acerca.html" class="enlace">Ir a Acerca →</a>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <script src="mi-framework.js"></script>
-</body>
-</html>'>Copiar HTML</button>
-        </div>
-        <div class="bloque-codigo">
-<pre>&lt;!DOCTYPE html&gt;
-&lt;html lang="es"&gt;
-&lt;head&gt;
-  &lt;meta charset="UTF-8"&gt;
-  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
-  &lt;title&gt;Mi Página&lt;/title&gt;
-  &lt;link rel="stylesheet" href="mi-framework.css"&gt;
-&lt;/head&gt;
-&lt;body&gt;
-
-  &lt;main class="contenedor seccion"&gt;
-    &lt;h1&gt;Hola Mundo&lt;/h1&gt;
-    &lt;p&gt;Editando solo con HTML.&lt;/p&gt;
-  &lt;/main&gt;
-
-  &lt;script src="mi-framework.js"&gt;&lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;</pre>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECCIÓN 1: SISTEMA DE COLUMNAS RESPONSIVE -->
-  <section id="estructura" class="seccion">
+  <footer class="pie-pagina">
     <div class="contenedor">
-      <h2>1. Estructura y Columnas Responsive</h2>
-      <p>Usa <span class="codigo-inline">.contenedor</span> para centrar el contenido, <span class="codigo-inline">.fila</span> para agrupar elementos y <span class="codigo-inline">.columna</span> para crear bloques que se apilan solos en celulares.</p>
-
-      <!-- Vista previa -->
-      <div class="fila margen-arriba">
-        <div class="columna tarjeta"><strong>Columna 1</strong><p>Se adapta automáticamente.</p></div>
-        <div class="columna tarjeta"><strong>Columna 2</strong><p>Mismo ancho en escritorio.</p></div>
-        <div class="columna tarjeta"><strong>Columna 3</strong><p>Baja en pantallas pequeñas.</p></div>
-      </div>
-
-      <!-- Código -->
-      <div class="cabecera-codigo">
-        <span>Código HTML para crear 3 columnas adaptables:</span>
-        <button class="boton-copiar" data-copiar='<div class="contenedor">
-  <div class="fila">
-    <div class="columna tarjeta">
-      <h3>Columna 1</h3>
-      <p>Contenido adaptable.</p>
-    </div>
-    <div class="columna tarjeta">
-      <h3>Columna 2</h3>
-      <p>Contenido adaptable.</p>
-    </div>
-    <div class="columna tarjeta">
-      <h3>Columna 3</h3>
-      <p>Contenido adaptable.</p>
-    </div>
-  </div>
-</div>'>Copiar HTML</button>
-      </div>
-      <div class="bloque-codigo">
-<pre>&lt;div class="contenedor"&gt;
-  &lt;div class="fila"&gt;
-    &lt;div class="columna tarjeta"&gt;
-      &lt;h3&gt;Columna 1&lt;/h3&gt;
-      &lt;p&gt;Contenido adaptable.&lt;/p&gt;
-    &lt;/div&gt;
-    &lt;div class="columna tarjeta"&gt;
-      &lt;h3&gt;Columna 2&lt;/h3&gt;
-      &lt;p&gt;Contenido adaptable.&lt;/p&gt;
-    &lt;/div&gt;
-    &lt;div class="columna tarjeta"&gt;
-      &lt;h3&gt;Columna 3&lt;/h3&gt;
-      &lt;p&gt;Contenido adaptable.&lt;/p&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-&lt;/div&gt;</pre>
+      <div class="pie-base" style="margin-top: 0; border-top: none; padding-top: 0;">
+        <span>Animate UI • Fuente Arial</span>
+        <span>Estructura dividida por categorías</span>
       </div>
     </div>
-  </section>
+  </footer>
 
-  <!-- SECCIÓN 2: ANIMACIONES DE TEXTO -->
-  <section id="animaciones" class="seccion">
-    <div class="contenedor">
-      <h2>2. Animaciones de Texto</h2>
-      <p>Copia cualquiera de estos extractos y cambia las palabras dentro del atributo <span class="codigo-inline">data-palabras</span> separándolas por comas.</p>
-
-      <div class="fila margen-arriba">
-        <!-- Ejemplo A: Cambio de Texto -->
-        <div class="columna tarjeta">
-          <h3>A. Cambio de Texto</h3>
-          <div class="alerta">
-            Diseño: <strong class="texto-destacado texto-cambiante" data-palabras="Rápido, Limpio, Moderno" data-velocidad="2000">Rápido</strong>
-          </div>
-          
-          <div class="cabecera-codigo">
-            <span>Código HTML:</span>
-            <button class="boton-copiar" data-copiar='<p>
-  Diseño: 
-  <strong class="texto-destacado texto-cambiante" 
-          data-palabras="Rápido, Limpio, Moderno" 
-          data-velocidad="2000">
-    Rápido
-  </strong>
-</p>'>Copiar HTML</button>
-          </div>
-          <div class="bloque-codigo">
-<pre>&lt;p&gt;
-  Diseño: 
-  &lt;strong class="texto-destacado texto-cambiante" 
-          data-palabras="Rápido, Limpio, Moderno" 
-          data-velocidad="2000"&gt;
-    Rápido
-  &lt;/strong&gt;
-&lt;/p&gt;</pre>
-          </div>
-        </div>
-
-        <!-- Ejemplo B: Texto Flotante -->
-        <div class="columna tarjeta">
-          <h3>B. Texto Flotante</h3>
-          <div class="alerta alerta-exito">
-            <span class="texto-flotante">🚀 <strong>¡Elemento flotando!</strong></span>
-          </div>
-
-          <div class="cabecera-codigo">
-            <span>Código HTML:</span>
-            <button class="boton-copiar" data-copiar='<span class="texto-flotante">
-  🚀 ¡Elemento flotando!
-</span>'>Copiar HTML</button>
-          </div>
-          <div class="bloque-codigo">
-<pre>&lt;span class="texto-flotante"&gt;
-  🚀 ¡Elemento flotando!
-&lt;/span&gt;</pre>
-          </div>
-        </div>
-
-        <!-- Ejemplo C: Máquina de Escribir -->
-        <div class="columna tarjeta">
-          <h3>C. Máquina de Escribir</h3>
-          <div class="alerta alerta-advertencia">
-            Domina: <strong class="texto-maquina" data-palabras="HTML5, CSS3, JavaScript"></strong>
-          </div>
-
-          <div class="cabecera-codigo">
-            <span>Código HTML:</span>
-            <button class="boton-copiar" data-copiar='<p>
-  Domina: 
-  <strong class="texto-maquina" 
-          data-palabras="HTML5, CSS3, JavaScript">
-  </strong>
-</p>'>Copiar HTML</button>
-          </div>
-          <div class="bloque-codigo">
-<pre>&lt;p&gt;
-  Domina: 
-  &lt;strong class="texto-maquina" 
-          data-palabras="HTML5, CSS3, JavaScript"&gt;
-  &lt;/strong&gt;
-&lt;/p&gt;</pre>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECCIÓN 3: BOTONES, ENLACES Y ALERTAS -->
-  <section id="componentes" class="seccion">
-    <div class="contenedor">
-      <h2>3. Botones, Enlaces y Alertas</h2>
-      <p>Puedes aplicar las clases de botón tanto a etiquetas <span class="codigo-inline">&lt;button&gt;</span> como a enlaces <span class="codigo-inline">&lt;a&gt;</span>.</p>
-
-      <div class="tarjeta margen-arriba">
-        <h3>Vista Previa de Botones y Enlaces</h3>
-        <div class="fila" style="align-items: center;">
-          <button class="boton boton-primario">Primario</button>
-          <button class="boton boton-secundario">Secundario</button>
-          <button class="boton boton-contorno">Contorno</button>
-          <button class="boton boton-peligro">Peligro</button>
-          <a href="#ventanas" class="enlace">Enlace con subrayado animado →</a>
-        </div>
-
-        <div class="cabecera-codigo">
-          <span>Código HTML de Botones y Enlaces:</span>
-          <button class="boton-copiar" data-copiar='<button class="boton boton-primario">Primario</button>
-<button class="boton boton-secundario">Secundario</button>
-<button class="boton boton-contorno">Contorno</button>
-<button class="boton boton-peligro">Peligro</button>
-
-<a href="#" class="enlace">Enlace animado →</a>'>Copiar HTML</button>
-        </div>
-        <div class="bloque-codigo">
-<pre>&lt;button class="boton boton-primario"&gt;Primario&lt;/button&gt;
-&lt;button class="boton boton-secundario"&gt;Secundario&lt;/button&gt;
-&lt;button class="boton boton-contorno"&gt;Contorno&lt;/button&gt;
-&lt;button class="boton boton-peligro"&gt;Peligro&lt;/button&gt;
-
-&lt;a href="#" class="enlace"&gt;Enlace animado →&lt;/a&gt;</pre>
-        </div>
-      </div>
-
-      <div class="tarjeta margen-arriba">
-        <h3>Vista Previa de Alertas</h3>
-        <div class="alerta"><strong>Nota:</strong> Esta es una alerta informativa por defecto.</div>
-        <div class="alerta alerta-exito"><strong>¡Éxito!</strong> Operación completada correctamente.</div>
-        <div class="alerta alerta-advertencia"><strong>Atención:</strong> Revisa los datos antes de continuar.</div>
-
-        <div class="cabecera-codigo">
-          <span>Código HTML de Alertas:</span>
-          <button class="boton-copiar" data-copiar='<div class="alerta">Alerta informativa.</div>
-<div class="alerta alerta-exito">Alerta de éxito.</div>
-<div class="alerta alerta-advertencia">Alerta de advertencia.</div>'>Copiar HTML</button>
-        </div>
-        <div class="bloque-codigo">
-<pre>&lt;div class="alerta"&gt;Alerta informativa.&lt;/div&gt;
-&lt;div class="alerta alerta-exito"&gt;Alerta de éxito.&lt;/div&gt;
-&lt;div class="alerta alerta-advertencia"&gt;Alerta de advertencia.&lt;/div&gt;</pre>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECCIÓN 4: VENTANAS MODALES -->
-  <section id="ventanas" class="seccion">
-    <div class="contenedor">
-      <h2>4. Ventanas Modales (Pop-ups)</h2>
-      <p>Para que una ventana funcione, el valor de <span class="codigo-inline">data-abrir-ventana</span> en el botón debe ser exactamente igual al <span class="codigo-inline">id</span> de la ventana.</p>
-
-      <div class="tarjeta margen-arriba">
-        <button class="boton boton-primario" data-abrir-ventana="ventana-ejemplo">Probar Ventana Ahora</button>
-
-        <div class="cabecera-codigo">
-          <span>Código HTML completo (Botón + Estructura de la Ventana):</span>
-          <button class="boton-copiar" data-copiar='<!-- 1. Botón que abre la ventana -->
-<button class="boton boton-primario" data-abrir-ventana="mi-ventana">
-  Abrir Ventana
-</button>
-
-<!-- 2. Estructura oculta de la ventana -->
-<div id="mi-ventana" class="ventana-fondo">
-  <div class="ventana-caja">
-    <div class="ventana-cabecera">
-      <h3>Título de la Ventana</h3>
-      <button class="boton-cerrar" data-cerrar-ventana>&times;</button>
-    </div>
-    <p>Aquí va el contenido de tu ventana.</p>
-    <div class="margen-arriba" style="text-align: right;">
-      <button class="boton boton-secundario" data-cerrar-ventana>Cerrar</button>
-    </div>
-  </div>
-</div>'>Copiar HTML</button>
-        </div>
-        <div class="bloque-codigo">
-<pre>&lt;!-- 1. Botón que abre la ventana --&gt;
-&lt;button class="boton boton-primario" data-abrir-ventana="mi-ventana"&gt;
-  Abrir Ventana
-&lt;/button&gt;
-
-&lt;!-- 2. Estructura oculta de la ventana --&gt;
-&lt;div id="mi-ventana" class="ventana-fondo"&gt;
-  &lt;div class="ventana-caja"&gt;
-    &lt;div class="ventana-cabecera"&gt;
-      &lt;h3&gt;Título de la Ventana&lt;/h3&gt;
-      &lt;button class="boton-cerrar" data-cerrar-ventana&gt;&amp;times;&lt;/button&gt;
-    &lt;/div&gt;
-    &lt;p&gt;Aquí va el contenido de tu ventana.&lt;/p&gt;
-    &lt;div class="margen-arriba" style="text-align: right;"&gt;
-      &lt;button class="boton boton-secundario" data-cerrar-ventana&gt;Cerrar&lt;/button&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-&lt;/div&gt;</pre>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- VENTANA MODAL DE PRUEBA -->
-  <div id="ventana-ejemplo" class="ventana-fondo">
-    <div class="ventana-caja">
-      <div class="ventana-cabecera">
-        <h3>¡Ventana Funcionando!</h3>
-        <button class="boton-cerrar" data-cerrar-ventana>&times;</button>
-      </div>
-      <p>Copia el extracto de la sección 4 para crear tantas ventanas como necesites en tu proyecto, solo asegúrate de cambiar el <strong>id</strong> de cada una.</p>
-      <div class="margen-arriba" style="text-align: right;">
-        <button class="boton boton-primario" data-cerrar-ventana>Entendido</button>
-      </div>
-    </div>
-  </div>
-
-  <script src="mi-framework.js"></script>
+  <script src="animate-ui.js"></script>
 </body>
 </html>
