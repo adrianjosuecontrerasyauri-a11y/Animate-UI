@@ -1,1 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animaciones de Texto - Animate UI</title>
+  <link rel="stylesheet" href="animate-ui.css">
+</head>
+<body>
+<main class="seccion aparecer">
+    <div class="contenedor">
+      <h1>Animaciones de Texto</h1>
+      <p>Efectos listos para copiar y editar mediante atributos <span class="codigo-inline">data-*</span>.</p>
 
+      <div class="fila margen-arriba">
+        <section class="columna tarjeta">
+          <h2>Cambio de Texto y Máquina</h2>
+          <div class="alerta">
+            Modo: <strong class="texto-destacado texto-cambiante" data-palabras="Rápido, Claro, Ligero" data-velocidad="2000">Rápido</strong>
+          </div>
+          <div class="alerta alerta-advertencia">
+            Base: <strong class="texto-maquina" data-palabras="HTML5, CSS3, JavaScript"></strong>
+          </div>
+          <div class="cabecera-codigo">
+            <span>Código HTML:</span>
+            <button class="boton-copiar" type="button">Copiar HTML</button>
+          </div>
+          <div class="bloque-codigo">
+<pre>&lt;strong class="texto-destacado texto-cambiante" data-palabras="Rápido, Claro, Ligero" data-velocidad="2000"&gt;Rápido&lt;/strong&gt;
+&lt;strong class="texto-maquina" data-palabras="HTML5, CSS3, JavaScript"&gt;&lt;/strong&gt;</pre>
+          </div>
+        </section>
+
+        <section class="columna tarjeta">
+          <h2>Brillo, Onda, Pulso y Contador</h2>
+          <p><span class="texto-brillo" style="font-size: 1.25rem;">Texto con Brillo</span></p>
+          <p><strong class="texto-onda texto-destacado">Onda en Letras</strong></p>
+          <p>
+            <span class="texto-flotante">Flotante</span> •
+            <span class="texto-pulso"><strong>Pulso</strong></span> •
+            <strong class="texto-contador" data-destino="100" data-duracion="1600" data-sufijo="%">0%</strong>
+          </p>
+          <div class="cabecera-codigo">
+            <span>Código HTML:</span>
+            <button class="boton-copiar" type="button">Copiar HTML</button>
+          </div>
+          <div class="bloque-codigo">
+<pre>&lt;span class="texto-brillo"&gt;Texto con Brillo&lt;/span&gt;
+&lt;strong class="texto-onda texto-destacado"&gt;Onda en Letras&lt;/strong&gt;
+&lt;strong class="texto-contador" data-destino="100" data-duracion="1600" data-sufijo="%"&gt;0%&lt;/strong&gt;</pre>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <div class="pie-base" style="margin-top: 0; border-top: none; padding-top: 0;">
+        <span>Animate UI • Animaciones de Texto</span>
+        <a href="animaciones-svg.html" style="color: #cbd5e1;">Siguiente: Animaciones SVG →</a>
+      </div>
+    </div>
+  </footer>
+  <script src="animate-ui.js"></script>
+</body>
+</html>
