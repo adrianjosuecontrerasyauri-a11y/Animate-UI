@@ -263,6 +263,69 @@ function iniciarFormularios() {
         form.appendChild(aviso);
       }
       aviso.innerHTML = "<strong>¡Enviado!</strong> Formulario procesado correctamente.";
+function iniciarVentanasModales() {
+  let ultimoActivador = null;
+
+  function abrirVentana(id, activador) {
+    const ventana = document.getElementById(id);
+    if (!ventana || !ventana.classList.contains("ventana")) return;
+    ultimoActivador = activador || document.activeElement;
+    ventana.classList.add("abierta");
+    ventana.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+
+    const focoInicial = ventana.querySelector("[data-cerrar], button, [href], input");
+    if (focoInicial) focoInicial.focus({ preventScroll: true });
+  }
+
+  function cerrarVentana(ventana) {
+    if (!ventana) return;
+    ventana.classList.remove("abierta");
+    ventana.setAttribute("aria-hidden", "true");
+
+    if (!document.querySelector(".ventana.abierta")) {
+      document.body.style.overflow = "";
+    }
+    if (ultimoActivador && typeof ultimoActivador.focus === "function") {
+      ultimoActivador.focus({ preventScroll: true });
+      ultimoActivador = null;
+    }
+  }
+
+  document.addEventListener("click", (evento) => {
+    const abrir = evento.target.closest("[data-abrir]");
+    if (abrir) {
+      evento.preventDefault();
+      abrirVentana(abrir.getAttribute("data-abrir"), abrir);
+      return;
+    }
+
+    const aceptar = evento.target.closest("[data-aceptar]");
+    if (aceptar) {
+      const mensaje = aceptar.getAttribute("data-aceptar-mensaje");
+      if (mensaje) alert(mensaje);
+      cerrarVentana(aceptar.closest(".ventana"));
+      return;
+    }
+
+    const cerrar = evento.target.closest("[data-cerrar]");
+    if (cerrar) {
+      cerrarVentana(cerrar.closest(".ventana"));
+      return;
+    }
+
+    if (evento.target.classList && evento.target.classList.contains("ventana")) {
+      cerrarVentana(evento.target);
+    }
+  });
+
+  document.addEventListener("keydown", (evento) => {
+    if (evento.key !== "Escape") return;
+    const abiertas = document.querySelectorAll(".ventana.abierta");
+    if (abiertas.length === 0) return;
+    cerrarVentana(abiertas[abiertas.length - 1]);
+  });
+}
     });
   });
 }
