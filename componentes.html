@@ -210,11 +210,128 @@
     <div class="contenedor">
       <div class="pie-base" style="margin-top: 0; border-top: none; padding-top: 0;">
         <span>Animate UI • Medios y Modales</span>
+        <a href="index.html" style="color: #cbd5e1;">← Volver a Inicio</a>
+      </div>
+    </div>
+  </footer>
+<header class="barra-navegacion">
+    <div class="contenedor">
+      <a href="../index.html" class="marca">Animate <span class="texto-destacado">UI</span></a>
+      <button class="boton-menu-movil" type="button" aria-label="Abrir menú" aria-expanded="false" data-icono-cerrado="☰" data-icono-abierto="✕">☰</button>
+      <nav>
+        <ul class="menu-enlaces">
+          <li><a href="../index.html" class="enlace">Inicio</a></li>
+          <li><a href="animaciones-texto.html" class="enlace">Texto Animado</a></li>
+          <li><a href="animaciones-svg.html" class="enlace">SVG Animado</a></li>
+          <li><a href="componentes-basicos.html" class="enlace">Componentes Básicos</a></li>
+          <li><a href="componentes-medios.html" class="enlace">Medios y Modales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <h1>Medios, Modales y Formularios</h1>
+
+      <section class="tarjeta margen-arriba">
+        <h2>Carrusel y Video de Escritorio</h2>
+        <div class="carrusel margen-arriba" data-auto="4500">
+          <button class="carrusel-boton carrusel-anterior" type="button" aria-label="Anterior">&#10094;</button>
+          <div class="carrusel-pista">
+            <div class="carrusel-diapositiva"><h3>Diapositiva 1</h3><p>Primer bloque deslizable.</p></div>
+            <div class="carrusel-diapositiva"><h3>Diapositiva 2</h3><p>Segundo bloque deslizable.</p></div>
+          </div>
+          <button class="carrusel-boton carrusel-siguiente" type="button" aria-label="Siguiente">&#10095;</button>
+          <div class="carrusel-indicadores"></div>
+        </div>
+
+        <div class="video-escritorio margen-arriba">
+          <video autoplay muted loop playsinline>
+            <source src="../tu-video.mp4" type="video/mp4">
+          </video>
+          <div class="video-contenido">
+            <h3>Video de Escritorio</h3>
+            <p>Reemplaza <span class="codigo-inline">tu-video.mp4</span> con tu archivo.</p>
+          </div>
+        </div>
+
+        <div class="cabecera-codigo">
+          <span>Código HTML:</span>
+          <button class="boton-copiar" type="button">Copiar HTML</button>
+        </div>
+        <div class="bloque-codigo">
+<pre>&lt;div class="carrusel" data-auto="4500"&gt;
+  &lt;button class="carrusel-boton carrusel-anterior" type="button"&gt;&amp;#10094;&lt;/button&gt;
+  &lt;div class="carrusel-pista"&gt;
+    &lt;div class="carrusel-diapositiva"&gt;&lt;h3&gt;Diapositiva 1&lt;/h3&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;button class="carrusel-boton carrusel-siguiente" type="button"&gt;&amp;#10095;&lt;/button&gt;
+  &lt;div class="carrusel-indicadores"&gt;&lt;/div&gt;
+&lt;/div&gt;</pre>
+        </div>
+      </section>
+
+      <section class="tarjeta margen-arriba">
+        <h2>Ventanas Modales y Formulario</h2>
+        <div class="fila margen-arriba">
+          <button class="boton boton-primario" type="button" data-abrir="m-aviso">Modal Un Botón</button>
+          <button class="boton boton-contorno" type="button" data-abrir="m-confirmar">Modal Aceptar y Cancelar</button>
+        </div>
+
+        <form class="formulario margen-arriba" data-aviso="true">
+          <div class="grupo-campo">
+            <label class="etiqueta" for="m-nombre">Nombre</label>
+            <input id="m-nombre" class="campo" type="text" placeholder="Tu nombre" required>
+          </div>
+          <div><button class="boton boton-primario" type="submit">Enviar</button></div>
+        </form>
+
+        <div class="cabecera-codigo">
+          <span>Código HTML:</span>
+          <button class="boton-copiar" type="button">Copiar HTML</button>
+        </div>
+        <div class="bloque-codigo">
+<pre>&lt;button class="boton boton-primario" type="button" data-abrir="m-aviso"&gt;Abrir Aviso&lt;/button&gt;
+&lt;div id="m-aviso" class="ventana"&gt;
+  &lt;div class="ventana-caja"&gt;
+    &lt;div class="ventana-cabecera"&gt;&lt;h3&gt;Aviso&lt;/h3&gt;&lt;button class="ventana-cerrar" type="button" data-cerrar&gt;&amp;times;&lt;/button&gt;&lt;/div&gt;
+    &lt;p&gt;Mensaje informativo.&lt;/p&gt;
+    &lt;div class="ventana-pie"&gt;&lt;button class="boton boton-primario" type="button" data-cerrar&gt;Aceptar&lt;/button&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="m-aviso" class="ventana">
+    <div class="ventana-caja">
+      <div class="ventana-cabecera"><h3>Aviso Importante</h3><button class="ventana-cerrar" type="button" data-cerrar aria-label="Cerrar">&times;</button></div>
+      <p>Ventana informativa con un solo botón Aceptar.</p>
+      <div class="ventana-pie"><button class="boton boton-primario" type="button" data-cerrar>Aceptar</button></div>
+    </div>
+  </div>
+
+  <div id="m-confirmar" class="ventana">
+    <div class="ventana-caja">
+      <div class="ventana-cabecera"><h3>Confirmar Acción</h3><button class="ventana-cerrar" type="button" data-cerrar aria-label="Cerrar">&times;</button></div>
+      <p>¿Deseas continuar con esta acción?</p>
+      <div class="ventana-pie">
+        <button class="boton boton-contorno" type="button" data-cerrar>Cancelar</button>
+        <button class="boton boton-primario" type="button" data-aceptar data-aceptar-mensaje="Acción confirmada.">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <div class="pie-base" style="margin-top: 0; border-top: none; padding-top: 0;">
+        <span>Animate UI • Medios y Modales</span>
         <a href="../index.html" style="color: #cbd5e1;">← Volver a Inicio</a>
       </div>
     </div>
   </footer>
-
   <script src="js/animate-ui.js"></script>
 </body>
 </html>
