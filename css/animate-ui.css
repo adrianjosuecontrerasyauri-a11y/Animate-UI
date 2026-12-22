@@ -743,6 +743,52 @@ p {
   font-size: 0.88rem;
   color: #94a3b8;
 }
+/* --- Variantes del Componente Barra de Navegación --- */
+.barra-navegacion.barra-centrada .contenedor {
+  justify-content: flex-start;
+}
+
+.barra-navegacion.barra-centrada nav {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.barra-navegacion.barra-oscura {
+  background-color: #0f172a;
+  border-bottom-color: #1e293b;
+  box-shadow: none;
+}
+
+.barra-navegacion.barra-oscura .marca,
+.barra-navegacion.barra-oscura .enlace {
+  color: #f8fafc;
+}
+
+.barra-navegacion.barra-oscura .boton-menu-movil {
+  background-color: #1e293b;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+@media (max-width: 1060px) {
+  .barra-navegacion.barra-oscura .menu-enlaces {
+    background-color: #0f172a;
+    border-color: #1e293b;
+  }
+}
+
+.barra-acciones {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1060px) {
+  .barra-acciones {
+    display: none;
+  }
+}
   width: 100%;
   aspect-ratio: 16 / 9;
   border-radius: var(--radio);
