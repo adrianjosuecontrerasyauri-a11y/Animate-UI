@@ -6,64 +6,6 @@
   <title>Error 404 - Animate UI</title>
   <link rel="stylesheet" href="css/animate-ui.css">
 </head>
-<body>
-  <main class="seccion aparecer">
-    <div class="contenedor centrado" style="min-height: 62vh; justify-content: center;">
-
-      <!-- SVG animado (flota y late al mismo tiempo usando un contenedor exterior) -->
-      <div class="svg-flotar margen-abajo">
-        <svg class="svg-animado svg-latido" width="96" height="96" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-          <circle cx="50" cy="50" r="42" stroke="#dc2626" stroke-width="6"/>
-          <path d="M50 28 V54" stroke="#dc2626" stroke-width="7" stroke-linecap="round"/>
-          <circle cx="50" cy="69" r="4.5" fill="#dc2626"/>
-        </svg>
-      </div>
-
-      <span class="alerta alerta-advertencia" style="margin-bottom: 1rem;">
-        <strong>Error 404</strong> • Ruta no encontrada
-      </span>
-
-      <h1>¡Vaya! Esta página no existe</h1>
-
-      <p style="max-width: 560px;">
-        Es posible que el enlace esté roto, haya cambiado de nombre o la dirección que escribiste contenga un error.
-      </p>
-
-      <div class="fila margen-arriba" style="justify-content: center;">
-        <a href="../index.html" class="boton boton-primario">Volver al inicio</a>
-        <button class="boton boton-contorno" type="button" data-abrir="modal-ayuda-error">¿Qué puedo hacer?</button>
-      </div>
-
-      <p class="margen-arriba" style="font-size: 0.9rem;">
-        ¿Necesitas ayuda? <a href="contacto.html" class="enlace">Ir a Contacto →</a>
-      </p>
-
-    </div>
-  </main>
-
-  <!-- Modal informativa de ayuda -->
-  <div id="modal-ayuda-error" class="ventana">
-    <div class="ventana-caja">
-      <div class="ventana-cabecera">
-        <h3>Posibles soluciones</h3>
-        <button class="ventana-cerrar" type="button" data-cerrar aria-label="Cerrar">&times;</button>
-      </div>
-      <p>Revisa que la dirección esté escrita correctamente o regresa al inicio para navegar a la sección que buscas.</p>
-      <div class="ventana-pie">
-        <a href="../index.html" class="boton boton-contorno">Ir a Inicio</a>
-        <button class="boton boton-primario" type="button" data-cerrar>Aceptar</button>
-      </div>
-    </div>
-  </div>
-
-  <footer class="pie-pagina">
-    <div class="contenedor">
-      <div class="pie-base" style="margin-top: 0; border-top: none; padding-top: 0;">
-        <span>Animate UI • Página de Error 404</span>
-        <a href="index.html" style="color: #cbd5e1;">← Volver a Inicio</a>
-      </div>
-    </div>
-  </footer>
 
   <script src="js/animate-ui.js"></script>
 </body>
