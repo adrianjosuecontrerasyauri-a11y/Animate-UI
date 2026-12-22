@@ -294,3 +294,12 @@ function iniciarFormularios() {
     });
   });
 }
+function marcarEnlaceActivo() {
+  const rutaActual = window.location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll(".barra-navegacion .menu-enlaces .enlace").forEach((enlace) => {
+    const href = (enlace.getAttribute("href") || "").split("/").pop();
+    if (href && href === rutaActual) {
+      enlace.classList.add("activo");
+    }
+  });
+}
