@@ -214,21 +214,6 @@
       </div>
     </div>
   </footer>
-<header class="barra-navegacion">
-    <div class="contenedor">
-      <a href="../index.html" class="marca">Animate <span class="texto-destacado">UI</span></a>
-      <button class="boton-menu-movil" type="button" aria-label="Abrir menú" aria-expanded="false" data-icono-cerrado="☰" data-icono-abierto="✕">☰</button>
-      <nav>
-        <ul class="menu-enlaces">
-          <li><a href="../index.html" class="enlace">Inicio</a></li>
-          <li><a href="animaciones-texto.html" class="enlace">Texto Animado</a></li>
-          <li><a href="animaciones-svg.html" class="enlace">SVG Animado</a></li>
-          <li><a href="componentes-basicos.html" class="enlace">Componentes Básicos</a></li>
-          <li><a href="componentes-medios.html" class="enlace">Medios y Modales</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
 
   <main class="seccion">
     <div class="contenedor">
@@ -323,7 +308,57 @@
       </div>
     </div>
   </div>
+<section id="componente-navbar" class="tarjeta margen-arriba">
+  <h2>Componente: Barra de Navegación</h2>
+  <p>Variante lista para copiar con marca, enlaces, botón de acción y menú móvil.</p>
 
+  <!-- Vista previa del componente -->
+  <div class="barra-navegacion margen-arriba" style="position: static; border-radius: var(--radio);">
+    <div class="contenedor">
+      <a href="#" class="marca">Animate <span class="texto-destacado">UI</span></a>
+      <button class="boton-menu-movil"
+              type="button"
+              aria-label="Abrir menú"
+              aria-expanded="false"
+              data-icono-cerrado="☰"
+              data-icono-abierto="✕">☰</button>
+      <nav>
+        <ul class="menu-enlaces">
+          <li><a href="#" class="enlace activo">Inicio</a></li>
+          <li><a href="#" class="enlace">Funciones</a></li>
+          <li><a href="#" class="enlace">Precios</a></li>
+          <li><a href="#" class="enlace">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="barra-acciones">
+        <a href="#" class="boton boton-primario" style="padding: 0.45rem 0.9rem; font-size: 0.88rem;">Empezar</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="cabecera-codigo">
+    <span>Código HTML:</span>
+    <button class="boton-copiar" type="button">Copiar HTML</button>
+  </div>
+  <div class="bloque-codigo">
+<pre>&lt;header class="barra-navegacion"&gt;
+  &lt;div class="contenedor"&gt;
+    &lt;a href="index.html" class="marca"&gt;Animate &lt;span class="texto-destacado"&gt;UI&lt;/span&gt;&lt;/a&gt;
+    &lt;button class="boton-menu-movil" type="button" aria-label="Abrir menú" aria-expanded="false" data-icono-cerrado="☰" data-icono-abierto="✕"&gt;☰&lt;/button&gt;
+    &lt;nav&gt;
+      &lt;ul class="menu-enlaces"&gt;
+        &lt;li&gt;&lt;a href="index.html" class="enlace activo"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#funciones" class="enlace"&gt;Funciones&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#contacto" class="enlace"&gt;Contacto&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+    &lt;div class="barra-acciones"&gt;
+      &lt;a href="#empezar" class="boton boton-primario"&gt;Empezar&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;</pre>
+  </div>
+</section>
   <footer class="pie-pagina">
     <div class="contenedor">
       <div class="pie-base" style="margin-top: 0; border-top: none; padding-top: 0;">
