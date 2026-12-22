@@ -4,10 +4,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Animaciones de Texto - Animate UI</title>
-  <link rel="stylesheet" href=".../css/animate-ui.css">
+  <link rel="stylesheet" href="../animate-ui.css">
 </head>
 <body>
-<main class="seccion aparecer">
+
+  <header class="barra-navegacion">
+    <div class="contenedor">
+      <a href="../index.html" class="marca">Animate <span class="texto-destacado">UI</span></a>
+      <button class="boton-menu-movil" type="button" aria-label="Abrir menú" aria-expanded="false" data-icono-cerrado="☰" data-icono-abierto="✕">☰</button>
+      <nav>
+        <ul class="menu-enlaces">
+          <li><a href="../index.html" class="enlace">Inicio</a></li>
+          <li><a href="animaciones-texto.html" class="enlace">Texto Animado</a></li>
+          <li><a href="animaciones-svg.html" class="enlace">SVG Animado</a></li>
+          <li><a href="componentes-basicos.html" class="enlace">Componentes Básicos</a></li>
+          <li><a href="componentes-medios.html" class="enlace">Medios y Modales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="seccion aparecer">
     <div class="contenedor">
       <h1>Animaciones de Texto</h1>
       <p>Efectos listos para copiar y editar mediante atributos <span class="codigo-inline">data-*</span>.</p>
@@ -62,6 +79,66 @@
       </div>
     </div>
   </footer>
-  <script src=".../js/animate-ui.js"></script>
+  <main class="seccion aparecer">
+    <div class="contenedor">
+      <h1>Animaciones SVG</h1>
+      <p>Aplica <span class="codigo-inline">.svg-dibujar</span>, <span class="codigo-inline">.svg-rotar</span>, <span class="codigo-inline">.svg-latido</span> o <span class="codigo-inline">.svg-flotar</span> a tus gráficos vectoriales.</p>
+
+      <div class="fila margen-arriba">
+        <section class="columna tarjeta centrado">
+          <h2>Dibujo de Trazo</h2>
+          <svg class="svg-animado" width="90" height="90" viewBox="0 0 100 100" fill="none">
+            <circle class="svg-dibujar" cx="50" cy="50" r="38" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+            <path class="svg-dibujar" d="M32 52 L45 65 L70 38" stroke="#16a34a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="cabecera-codigo" style="width: 100%;">
+            <span>Código HTML:</span>
+            <button class="boton-copiar" type="button">Copiar HTML</button>
+          </div>
+          <div class="bloque-codigo" style="width: 100%; text-align: left;">
+<pre>&lt;svg class="svg-animado" width="90" height="90" viewBox="0 0 100 100" fill="none"&gt;
+  &lt;circle class="svg-dibujar" cx="50" cy="50" r="38" stroke="#2563eb" stroke-width="6"/&gt;
+  &lt;path class="svg-dibujar" d="M32 52 L45 65 L70 38" stroke="#16a34a" stroke-width="6"/&gt;
+&lt;/svg&gt;</pre>
+          </div>
+        </section>
+
+        <section class="columna tarjeta centrado">
+          <h2>Rotación, Latido y Flotación</h2>
+          <div class="fila" style="justify-content: center; align-items: center; padding: 0.75rem 0;">
+            <svg class="svg-animado svg-rotar" width="64" height="64" viewBox="0 0 100 100" fill="none">
+              <circle cx="50" cy="50" r="34" stroke="#2563eb" stroke-width="8" stroke-dasharray="40 20"/>
+            </svg>
+            <svg class="svg-animado svg-latido" width="64" height="64" viewBox="0 0 100 100">
+              <path d="M50 84 C20 62 12 44 12 31 C12 20 21 12 32 12 C40 12 46 16 50 23 C54 16 60 12 68 12 C79 12 88 20 88 31 C88 44 80 62 50 84 Z" fill="#dc2626"/>
+            </svg>
+            <svg class="svg-animado svg-flotar" width="64" height="64" viewBox="0 0 100 100">
+              <polygon points="50,12 61,38 89,40 67,58 74,86 50,70 26,86 33,58 11,40 39,38" fill="#d97706"/>
+            </svg>
+          </div>
+          <div class="cabecera-codigo" style="width: 100%;">
+            <span>Código HTML:</span>
+            <button class="boton-copiar" type="button">Copiar HTML</button>
+          </div>
+          <div class="bloque-codigo" style="width: 100%; text-align: left;">
+<pre>&lt;svg class="svg-animado svg-rotar" width="64" height="64" viewBox="0 0 100 100" fill="none"&gt;
+  &lt;circle cx="50" cy="50" r="34" stroke="#2563eb" stroke-width="8" stroke-dasharray="40 20"/&gt;
+&lt;/svg&gt;</pre>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <div class="pie-base" style="margin-top: 0; border-top: none; padding-top: 0;">
+        <span>Animate UI • Animaciones SVG</span>
+        <a href="componentes-basicos.html" style="color: #cbd5e1;">Siguiente: Componentes Básicos →</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../animate-ui.js"></script>
 </body>
 </html>
+
