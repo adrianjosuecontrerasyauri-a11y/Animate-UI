@@ -224,57 +224,6 @@
         </div>
       </section>
 
-      <section class="tarjeta margen-arriba">
-        <h2>Ventanas Modales y Formulario</h2>
-        <div class="fila margen-arriba">
-          <button class="boton boton-primario" type="button" data-abrir="m-aviso">Modal Un Botón</button>
-          <button class="boton boton-contorno" type="button" data-abrir="m-confirmar">Modal Aceptar y Cancelar</button>
-        </div>
-
-        <form class="formulario margen-arriba" data-aviso="true">
-          <div class="grupo-campo">
-            <label class="etiqueta" for="m-nombre">Nombre</label>
-            <input id="m-nombre" class="campo" type="text" placeholder="Tu nombre" required>
-          </div>
-          <div><button class="boton boton-primario" type="submit">Enviar</button></div>
-        </form>
-
-        <div class="cabecera-codigo">
-          <span>Código HTML:</span>
-          <button class="boton-copiar" type="button">Copiar HTML</button>
-        </div>
-        <div class="bloque-codigo">
-<pre>&lt;button class="boton boton-primario" type="button" data-abrir="m-aviso"&gt;Abrir Aviso&lt;/button&gt;
-&lt;div id="m-aviso" class="ventana"&gt;
-  &lt;div class="ventana-caja"&gt;
-    &lt;div class="ventana-cabecera"&gt;&lt;h3&gt;Aviso&lt;/h3&gt;&lt;button class="ventana-cerrar" type="button" data-cerrar&gt;&amp;times;&lt;/button&gt;&lt;/div&gt;
-    &lt;p&gt;Mensaje informativo.&lt;/p&gt;
-    &lt;div class="ventana-pie"&gt;&lt;button class="boton boton-primario" type="button" data-cerrar&gt;Aceptar&lt;/button&gt;&lt;/div&gt;
-  &lt;/div&gt;
-&lt;/div&gt;</pre>
-        </div>
-      </section>
-    </div>
-  </main>
-
-  <div id="m-aviso" class="ventana">
-    <div class="ventana-caja">
-      <div class="ventana-cabecera"><h3>Aviso Importante</h3><button class="ventana-cerrar" type="button" data-cerrar aria-label="Cerrar">&times;</button></div>
-      <p>Ventana informativa con un solo botón Aceptar.</p>
-      <div class="ventana-pie"><button class="boton boton-primario" type="button" data-cerrar>Aceptar</button></div>
-    </div>
-  </div>
-
-  <div id="m-confirmar" class="ventana">
-    <div class="ventana-caja">
-      <div class="ventana-cabecera"><h3>Confirmar Acción</h3><button class="ventana-cerrar" type="button" data-cerrar aria-label="Cerrar">&times;</button></div>
-      <p>¿Deseas continuar con esta acción?</p>
-      <div class="ventana-pie">
-        <button class="boton boton-contorno" type="button" data-cerrar>Cancelar</button>
-        <button class="boton boton-primario" type="button" data-aceptar data-aceptar-mensaje="Acción confirmada.">Aceptar</button>
-      </div>
-    </div>
-  </div>
 <section id="componente-navbar" class="tarjeta margen-arriba">
   <h2>Componente: Barra de Navegación</h2>
   <p>Variante lista para copiar con marca, enlaces, botón de acción y menú móvil.</p>
