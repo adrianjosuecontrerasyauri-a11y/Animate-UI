@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MI-FRAMEWORK.JS - Archivo Único (Motor Declarativo en Español)
+   ANIMATE-UI.JS - Archivo Único (Motor Declarativo en Español)
    ========================================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -217,53 +217,6 @@ function iniciarCarruseles() {
 }
 
 function iniciarVentanasModales() {
-  document.addEventListener("click", (evento) => {
-    const abrir = evento.target.closest("[data-abrir]");
-    if (abrir) {
-      evento.preventDefault();
-      const v = document.getElementById(abrir.getAttribute("data-abrir"));
-      if (v) v.classList.add("abierta");
-      return;
-    }
-
-    const aceptar = evento.target.closest("[data-aceptar]");
-    if (aceptar) {
-      const msg = aceptar.getAttribute("data-aceptar-mensaje");
-      if (msg) alert(msg);
-      const v = aceptar.closest(".ventana");
-      if (v) v.classList.remove("abierta");
-      return;
-    }
-
-    const cerrar = evento.target.closest("[data-cerrar]");
-    if (cerrar) {
-      const v = cerrar.closest(".ventana");
-      if (v) v.classList.remove("abierta");
-      return;
-    }
-
-    if (evento.target.classList && evento.target.classList.contains("ventana")) {
-      evento.target.classList.remove("abierta");
-    }
-  });
-
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") document.querySelectorAll(".ventana.abierta").forEach((v) => v.classList.remove("abierta"));
-  });
-}
-
-function iniciarFormularios() {
-  document.querySelectorAll(".formulario[data-aviso='true']").forEach((form) => {
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      let aviso = form.querySelector(".mensaje-formulario");
-      if (!aviso) {
-        aviso = document.createElement("div");
-        aviso.className = "alerta alerta-exito mensaje-formulario margen-arriba";
-        form.appendChild(aviso);
-      }
-      aviso.innerHTML = "<strong>¡Enviado!</strong> Formulario procesado correctamente.";
-function iniciarVentanasModales() {
   let ultimoActivador = null;
 
   function abrirVentana(id, activador) {
@@ -326,6 +279,18 @@ function iniciarVentanasModales() {
     cerrarVentana(abiertas[abiertas.length - 1]);
   });
 }
+
+function iniciarFormularios() {
+  document.querySelectorAll(".formulario[data-aviso='true']").forEach((form) => {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      let aviso = form.querySelector(".mensaje-formulario");
+      if (!aviso) {
+        aviso = document.createElement("div");
+        aviso.className = "alerta alerta-exito mensaje-formulario margen-arriba";
+        form.appendChild(aviso);
+      }
+      aviso.innerHTML = "<strong>¡Enviado!</strong> Formulario procesado correctamente.";
     });
   });
 }
